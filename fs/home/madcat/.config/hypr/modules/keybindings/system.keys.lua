@@ -38,3 +38,10 @@ hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), locked)
 hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"), locked)
 hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), locked)
 hl.bind("F11", hl.dsp.window.fullscreen({}))
+
+-- Screenshots
+hl.bind("SHIFT + Print", hl.dsp.exec_cmd([[grim -g "$(slurp)" - | wl-copy]])) -- a region to clipboard
+hl.bind("Print", hl.dsp.exec_cmd("grim - | wl-copy")) -- entire screen to clipboard
+hl.bind("CTRL + SHIFT + Print", hl.dsp.exec_cmd(
+    [[grim -g "$(slurp)" "$HOME/Images/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png"]]
+)) -- a region to file
