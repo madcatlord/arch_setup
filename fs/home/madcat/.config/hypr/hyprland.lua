@@ -21,7 +21,7 @@ hl.monitor({
 hl.monitor({
 	output = "desc:Microstep G272QPF E2 0x01010101",
 	mode = "2560x1440@60.00",
-	position = "auto-center-left",
+	position = "auto-center-right",
 	scale = 1.25,
 })
 hl.monitor({
